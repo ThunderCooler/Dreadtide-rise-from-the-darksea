@@ -107,7 +107,7 @@ public class Movements : MonoBehaviour
         cointext.text = coins.ToString();
         if (health <= 0) StartCoroutine(die()); 
 
-        if (Keyboard.current.escapeKey.wasPressedThisFrame)
+        if ((Input.GetKeyDown(KeyCode.P))
         {
             MenuUI.SetActive(true);
             Time.timeScale = 0;
@@ -273,4 +273,5 @@ public class Movements : MonoBehaviour
         Vector2 dir = transform.localScale.x > 0 ? Vector2.right : Vector2.left;
         bulletScript.SetDirection2D(dir);
     }
+
 }
